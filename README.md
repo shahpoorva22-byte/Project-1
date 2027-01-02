@@ -1,1 +1,1 @@
-# Pet care Clinic Mangament Sysytem
+# Pet care Clinic Management System
